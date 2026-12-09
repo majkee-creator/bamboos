@@ -9,6 +9,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Globe,
+  LifeBuoy,
   Smartphone,
   Sparkles,
   X,
@@ -168,6 +169,19 @@ function AppShowcaseCard({
               >
                 <Globe className="h-4 w-4 text-white/65" />
                 <span>{app.websiteLabel ?? "Website"}</span>
+                <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
+              </a>
+            )}
+
+            {app.supportUrl && (
+              <a
+                href={app.supportUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-white/15 bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-white/85 transition hover:border-white/30 hover:bg-white/[0.08] hover:text-white"
+              >
+                <LifeBuoy className="h-4 w-4 text-white/65" />
+                <span>Support</span>
                 <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
               </a>
             )}

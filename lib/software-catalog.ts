@@ -20,6 +20,7 @@ export type PublishedApp = {
   googlePlayId?: string;
   websiteUrl?: string;
   websiteLabel?: string;
+  supportUrl?: string;
 };
 
 export type InDevelopmentProject = {
@@ -136,6 +137,8 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     appStoreUrl:
       "https://apps.apple.com/app/empires-dawn-of-civilization/id6829475045",
     appStoreId: "6829475045",
+    websiteUrl: "https://www.empires-app.com",
+    websiteLabel: "Website",
   },
   {
     slug: "wildswitch",
@@ -168,6 +171,7 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     ],
     appStoreUrl: "https://apps.apple.com/app/wildswitch/id6832195230",
     appStoreId: "6832195230",
+    supportUrl: "https://www.bamboos.sk/wildswitch/support",
   },
   {
     slug: "auraworld",
@@ -200,6 +204,8 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     ],
     appStoreUrl: "https://apps.apple.com/app/auraworld-ai-companion/id6785294588",
     appStoreId: "6785294588",
+    websiteUrl: "https://auraworld.app",
+    websiteLabel: "Website",
   },
   {
     slug: "meetbrief",
@@ -233,6 +239,8 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     appStoreUrl:
       "https://apps.apple.com/app/meetbrief-ai-meeting-notes/id6782604191",
     appStoreId: "6782604191",
+    websiteUrl: "https://www.getmeetbrief.app",
+    websiteLabel: "Website",
   },
   {
     slug: "offshore-fly",
@@ -266,6 +274,8 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     appStoreUrl:
       "https://apps.apple.com/app/offshorefly-drone-weather/id6790969834",
     appStoreId: "6790969834",
+    websiteUrl: "https://offshorefly.app",
+    websiteLabel: "Website",
   },
 ];
 
