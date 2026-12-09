@@ -2,6 +2,7 @@ export type PublishedApp = {
   slug: string;
   name: string;
   subtitle?: string;
+  featured?: boolean;
   category: string;
   tagline: string;
   description: string;
@@ -13,21 +14,6 @@ export type PublishedApp = {
     src: string;
     alt: string;
   }[];
-  appStoreUrl: string;
-  appStoreId: string;
-  websiteUrl?: string;
-  websiteLabel?: string;
-};
-
-export type ComingSoonApp = {
-  slug: string;
-  name: string;
-  category: string;
-  statusLabel: string;
-  description: string;
-  highlights: string[];
-  platforms: string[];
-  icon: string;
   appStoreUrl: string;
   appStoreId: string;
   googlePlayUrl?: string;
@@ -42,22 +28,38 @@ export type InDevelopmentProject = {
   description: string;
 };
 
-export const COMING_SOON_APPS: ComingSoonApp[] = [
+export const PUBLISHED_APPS: PublishedApp[] = [
   {
     slug: "now",
     name: "NOW – Meet Your Friends",
+    featured: true,
     category: "Social Networking",
-    statusLabel: "Coming Soon — submitted to Apple and Google for review",
+    tagline: "Less planning. More living. The best time is NOW.",
     description:
-      "A social networking app designed to bring friends together through live location sharing, spontaneous meetups, messaging, voice and video calls.",
+      "A real-life social networking app designed to bring friends together spontaneously. Organize friendships into customizable Private Circles, control live location and availability on your own terms, and connect through messaging, voice, and video calls.",
     highlights: [
-      "Live friend map with Ghost Mode ON by default",
-      "Spontaneous meetups, Moments, and Private Circles",
-      "End-to-end encrypted messaging, voice, and video calls",
+      "Customizable Private Circles with per-circle location and availability controls",
+      "Live friend map with privacy-first visibility and Ghost Mode",
+      "Messaging, spontaneous meetups, voice, and video calls across iOS and Android",
     ],
     platforms: ["iOS", "iPadOS", "Android"],
-    icon: "/software/now/icon.png",
-    appStoreUrl: "https://apps.apple.com/app/id6839253524",
+    icon: "/software/now/icon.jpg",
+    orientation: "portrait",
+    screenshots: [
+      {
+        src: "/software/now/screen-1.jpg",
+        alt: "NOW – Meet Your Friends live friend map and availability screenshot",
+      },
+      {
+        src: "/software/now/screen-2.jpg",
+        alt: "NOW – Meet Your Friends Private Circles controls screenshot",
+      },
+      {
+        src: "/software/now/screen-3.jpg",
+        alt: "NOW – Meet Your Friends spontaneous meetups and messaging screenshot",
+      },
+    ],
+    appStoreUrl: "https://apps.apple.com/app/now-meet-your-friends/id6839253524",
     appStoreId: "6839253524",
     googlePlayUrl: "https://play.google.com/store/apps/details?id=now.nowapp.app",
     googlePlayId: "now.nowapp.app",
@@ -65,25 +67,43 @@ export const COMING_SOON_APPS: ComingSoonApp[] = [
     websiteLabel: "nowapp.now",
   },
   {
-    slug: "wildswitch",
-    name: "WildSwitch",
-    category: "Multiplayer Game",
-    statusLabel: "Coming Soon — submitted for Apple review",
+    slug: "bw-camera",
+    name: "B&W Camera",
+    subtitle: "SHOOTBW",
+    category: "Photography & Video",
+    tagline: "Dedicated black-and-white photography and 4K video",
     description:
-      "A multiplayer animal adventure game featuring exciting chases, teamwork, rescues and immersive wildlife arenas.",
+      "See your shot in black and white before you take it. Built for photographers and filmmakers on iOS and Android, B&W Camera pairs a fluid live monochrome viewfinder with optical contrast filters, classic film stocks, high-resolution stills, 4K 60 fps video, and monochrome time-lapse.",
     highlights: [
-      "Fast-paced multiplayer animal chases and rescues",
-      "Teamwork-driven abilities across immersive wildlife arenas",
-      "Built for iPhone and iPad",
+      "Live monochrome viewfinder with smooth real-time GPU preview",
+      "Photo, 4K 60 fps video, and monochrome time-lapse capture modes",
+      "Optical spectral contrast filters and classic silver-halide film stocks",
     ],
-    platforms: ["iOS", "iPadOS"],
-    icon: "/software/wildswitch/icon.png",
-    appStoreUrl: "https://apps.apple.com/app/id6832195230",
-    appStoreId: "6832195230",
+    platforms: ["iOS", "Android"],
+    icon: "/software/bw-camera/icon.jpg",
+    orientation: "portrait",
+    screenshots: [
+      {
+        src: "/software/bw-camera/screen-1.jpg",
+        alt: "B&W Camera live monochrome viewfinder screenshot",
+      },
+      {
+        src: "/software/bw-camera/screen-2.jpg",
+        alt: "B&W Camera film stocks and optical filters screenshot",
+      },
+      {
+        src: "/software/bw-camera/screen-3.jpg",
+        alt: "B&W Camera black-and-white capture controls screenshot",
+      },
+    ],
+    appStoreUrl: "https://apps.apple.com/app/b-w-camera/id6809041972",
+    appStoreId: "6809041972",
+    googlePlayUrl:
+      "https://play.google.com/store/apps/details?id=app.shootbw.camera",
+    googlePlayId: "app.shootbw.camera",
+    websiteUrl: "https://www.shootbw.app",
+    websiteLabel: "shootbw.app",
   },
-];
-
-export const PUBLISHED_APPS: PublishedApp[] = [
   {
     slug: "empires",
     name: "EMPIRES: Dawn of Civilization",
@@ -118,39 +138,68 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     appStoreId: "6829475045",
   },
   {
-    slug: "bw-camera",
-    name: "B&W Camera",
-    subtitle: "SHOOTBW",
-    category: "Photography & Video",
-    tagline: "Black-and-white photography and video",
+    slug: "wildswitch",
+    name: "WildSwitch",
+    category: "Multiplayer Game",
+    tagline: "Fast-paced animal chase and rescue arenas",
     description:
-      "A dedicated monochrome camera built for photographers and filmmakers who want to compose directly in black and white. Shoot stills and cinematic 4K video with real-time optical contrast filters and classic film stocks.",
+      "Choose from eight forest animals—including bears, wolves, foxes, wild boars, deer, and moose—and jump into solo AI matches or online multiplayer arenas built around chases, captures, and teammate rescues.",
     highlights: [
-      "Live monochrome viewfinder with real-time GPU processing",
-      "Cinematic 4K black-and-white video recording",
-      "Optical spectral contrast filters and classic film stocks",
+      "Solo practice against AI opponents or live online multiplayer matches",
+      "8 playable forest animals with interactive 3D selection",
+      "4 distinct wildlife arenas focused on chase, capture, and rescue teamwork",
     ],
-    platforms: ["iOS"],
-    icon: "/software/bw-camera/icon.jpg",
+    platforms: ["iOS", "iPadOS"],
+    icon: "/software/wildswitch/icon.jpg",
+    orientation: "landscape",
+    screenshots: [
+      {
+        src: "/software/wildswitch/screen-1.jpg",
+        alt: "WildSwitch wildlife arena gameplay screenshot",
+      },
+      {
+        src: "/software/wildswitch/screen-2.jpg",
+        alt: "WildSwitch playable forest animals screenshot",
+      },
+      {
+        src: "/software/wildswitch/screen-3.jpg",
+        alt: "WildSwitch multiplayer chase and rescue action screenshot",
+      },
+    ],
+    appStoreUrl: "https://apps.apple.com/app/wildswitch/id6832195230",
+    appStoreId: "6832195230",
+  },
+  {
+    slug: "auraworld",
+    name: "AURAWORLD: AI Companion",
+    category: "AI Companion",
+    tagline: "Real-time voice and live camera AI companion",
+    description:
+      "Talk naturally with Aura and share what your camera sees in real time. Point your device at objects, places, or everyday moments to explore your surroundings with live visual understanding and hands-free voice camera switching.",
+    highlights: [
+      "Natural real-time voice conversations with live visual understanding",
+      "Voice-controlled front and back camera switching",
+      "Pay-as-you-go Aura Minutes with no subscription required",
+    ],
+    platforms: ["iOS", "iPadOS"],
+    icon: "/software/auraworld/icon.jpg",
     orientation: "portrait",
     screenshots: [
       {
-        src: "/software/bw-camera/screen-1.jpg",
-        alt: "B&W Camera live monochrome viewfinder screenshot",
+        src: "/software/auraworld/screen-1.jpg",
+        alt: "AURAWORLD: AI Companion live voice conversation screenshot",
       },
       {
-        src: "/software/bw-camera/screen-2.jpg",
-        alt: "B&W Camera film stocks and optical filters screenshot",
+        src: "/software/auraworld/screen-2.jpg",
+        alt: "AURAWORLD: AI Companion real-time camera understanding screenshot",
       },
       {
-        src: "/software/bw-camera/screen-3.jpg",
-        alt: "B&W Camera black-and-white capture controls screenshot",
+        src: "/software/auraworld/screen-3.jpg",
+        alt: "AURAWORLD: AI Companion interactive discovery screenshot",
       },
     ],
-    appStoreUrl: "https://apps.apple.com/app/b-w-camera/id6809041972",
-    appStoreId: "6809041972",
-    websiteUrl: "https://www.shootbw.app",
-    websiteLabel: "shootbw.app",
+    appStoreUrl: "https://apps.apple.com/app/auraworld-ai-companion/id6785294588",
+    appStoreId: "6785294588",
   },
   {
     slug: "meetbrief",

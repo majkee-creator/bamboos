@@ -5,14 +5,14 @@ import SoftwareStudioContent from "@/components/software/software-studio-content
 export const metadata: Metadata = {
   title: "Bamboos Software Studio — Mobile Apps, Creative Software & Games",
   description:
-    "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos, including EMPIRES: Dawn of Civilization, B&W Camera, MeetBrief, Offshore Fly, NOW – Meet Your Friends, and WildSwitch.",
+    "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos, including NOW – Meet Your Friends, B&W Camera, EMPIRES: Dawn of Civilization, WildSwitch, AURAWORLD, MeetBrief, and Offshore Fly.",
   alternates: {
     canonical: "https://www.bamboos.sk/software",
   },
   openGraph: {
     title: "Bamboos Software Studio",
     description:
-      "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos.",
+      "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos for iOS and Android.",
     url: "https://www.bamboos.sk/software",
     siteName: "Bamboos",
     type: "website",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Bamboos Software Studio",
     description:
-      "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos.",
+      "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos for iOS and Android.",
   },
 };
 
