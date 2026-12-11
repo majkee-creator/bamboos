@@ -18,6 +18,7 @@ export type PublishedApp = {
   appStoreId: string;
   googlePlayUrl?: string;
   googlePlayId?: string;
+  googlePlayComingSoon?: boolean;
   websiteUrl?: string;
   websiteLabel?: string;
   supportUrl?: string;
@@ -175,37 +176,39 @@ export const PUBLISHED_APPS: PublishedApp[] = [
   },
   {
     slug: "auraworld",
-    name: "AURAWORLD: AI Companion",
-    category: "AI Companion",
-    tagline: "Real-time voice and live camera AI companion",
+    name: "AURA: AI Reality Camera",
+    category: "Photography",
+    tagline: "See Beyond Reality — One camera. Infinite realities.",
     description:
-      "Talk naturally with Aura and share what your camera sees in real time. Point your device at objects, places, or everyday moments to explore your surroundings with live visual understanding and hands-free voice camera switching.",
+      "Transform your camera into a window across reality. Capture native photos and 4K video for free, understand your surroundings with on-device and cloud visual intelligence, reimagine spaces in true perspective, explore Time Travel reconstructions, talk naturally with AURA Voice, and keep private visual memories in My World.",
     highlights: [
-      "Natural real-time voice conversations with live visual understanding",
-      "Voice-controlled front and back camera switching",
-      "Pay-as-you-go Aura Minutes with no subscription required",
+      "Native Camera & 4K Video + Reality Slider (Understand, Reimagine, Time Travel)",
+      "Natural camera-grounded AURA Voice and 9:16 transformation video export",
+      "Private local-first My World memory protected by Face ID & Android Biometrics",
     ],
-    platforms: ["iOS", "iPadOS"],
+    platforms: ["iOS", "iPadOS", "Android"],
     icon: "/software/auraworld/icon.jpg",
     orientation: "portrait",
     screenshots: [
       {
         src: "/software/auraworld/screen-1.jpg",
-        alt: "AURAWORLD: AI Companion live voice conversation screenshot",
+        alt: "AURA: AI Reality Camera hero interface and Reality Slider",
       },
       {
         src: "/software/auraworld/screen-2.jpg",
-        alt: "AURAWORLD: AI Companion real-time camera understanding screenshot",
+        alt: "AURA Reimagine Before and After spatial interior transformation",
       },
       {
         src: "/software/auraworld/screen-3.jpg",
-        alt: "AURAWORLD: AI Companion interactive discovery screenshot",
+        alt: "AURA Time Travel historical AI reconstruction",
       },
     ],
     appStoreUrl: "https://apps.apple.com/app/auraworld-ai-companion/id6785294588",
     appStoreId: "6785294588",
+    googlePlayComingSoon: true,
     websiteUrl: "https://auraworld.app",
     websiteLabel: "Website",
+    supportUrl: "https://auraworld.app/support.html",
   },
   {
     slug: "meetbrief",

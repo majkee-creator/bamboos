@@ -5,7 +5,7 @@ import SoftwareStudioContent from "@/components/software/software-studio-content
 export const metadata: Metadata = {
   title: "Bamboos Software Studio — Mobile Apps, Creative Software & Games",
   description:
-    "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos, including NOW – Meet Your Friends, B&W Camera, EMPIRES: Dawn of Civilization, WildSwitch, AURAWORLD, MeetBrief, and Offshore Fly.",
+    "Independent mobile applications, creative software and interactive entertainment developed and published by Bamboos, including NOW – Meet Your Friends, B&W Camera, EMPIRES: Dawn of Civilization, WildSwitch, AURA: AI Reality Camera, MeetBrief, and Offshore Fly.",
   alternates: {
     canonical: "https://www.bamboos.sk/software",
   },
