@@ -280,6 +280,29 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     websiteUrl: "https://offshorefly.app",
     websiteLabel: "Website",
   },
+  {
+    slug: "glow",
+    name: "GLOW",
+    subtitle: "Make someone's day.",
+    category: "Social & Digital Gifting",
+    tagline: "Beautiful digital gifts. Real emotions.",
+    description:
+      "A universal digital gifting platform for sending personalized animated gifts, heartfelt messages, and neon doodles to friends or anyone via private shareable links — no app installation required to unwrap.",
+    highlights: [
+      "10 handcrafted procedural animated gifts with custom sound and haptics",
+      "Shareable private gift links viewable in any mobile or desktop browser",
+      "Friends-only direct gifting, QR discovery, and instant link revocation",
+    ],
+    platforms: ["iOS", "Web"],
+    icon: "/software/glow/icon.png",
+    orientation: "portrait",
+    screenshots: [],
+    appStoreUrl: "",
+    appStoreId: "",
+    websiteUrl: "https://glow.bamboos.sk",
+    websiteLabel: "Website",
+    supportUrl: "https://glow.bamboos.sk/support",
+  },
 ];
 
 export const IN_DEVELOPMENT_PROJECTS: InDevelopmentProject[] = [
