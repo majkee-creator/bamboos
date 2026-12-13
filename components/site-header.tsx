@@ -8,7 +8,7 @@ import { Menu, X } from "lucide-react";
 type SiteHeaderProps = {
   isHome?: boolean;
   subtitle?: string;
-  activePath?: "/" | "/software";
+  activePath?: "/" | "/software" | "/software/app-development";
 };
 
 export default function SiteHeader({
@@ -31,6 +31,8 @@ export default function SiteHeader({
 
   const servicesHref = isHome ? "#services" : "/#services";
   const contactHref = isHome ? "#contact" : "/#contact";
+  const isSoftwareStudio =
+    activePath === "/software" || activePath === "/software/app-development";
 
   return (
     <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-black/45 backdrop-blur-xl">
@@ -90,6 +92,21 @@ export default function SiteHeader({
           >
             Software Studio
           </Link>
+          {isSoftwareStudio && (
+            <Link
+              href="/software/app-development"
+              aria-current={
+                activePath === "/software/app-development" ? "page" : undefined
+              }
+              className={`transition hover:text-white ${
+                activePath === "/software/app-development"
+                  ? "font-medium text-white"
+                  : ""
+              }`}
+            >
+              App Development
+            </Link>
+          )}
         </nav>
 
         <button
@@ -156,6 +173,22 @@ export default function SiteHeader({
             >
               Software Studio
             </Link>
+            {isSoftwareStudio && (
+              <Link
+                href="/software/app-development"
+                onClick={() => setMobileOpen(false)}
+                aria-current={
+                  activePath === "/software/app-development" ? "page" : undefined
+                }
+                className={`py-1 transition hover:text-white ${
+                  activePath === "/software/app-development"
+                    ? "font-medium text-white"
+                    : ""
+                }`}
+              >
+                App Development
+              </Link>
+            )}
           </div>
         </nav>
       )}

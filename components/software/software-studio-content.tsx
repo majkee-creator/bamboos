@@ -19,6 +19,7 @@ import {
   PUBLISHED_APPS,
   type PublishedApp,
 } from "@/lib/software-catalog";
+import { SERVICE_TIERS } from "@/lib/app-development-data";
 
 type LightboxState = {
   appName: string;
@@ -376,6 +377,13 @@ export default function SoftwareStudioContent() {
               >
                 In Development
               </a>
+              <Link
+                href="/software/app-development"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-blue-400/35 bg-blue-500/15 px-6 py-3 text-sm font-medium uppercase tracking-[0.14em] text-blue-100 transition hover:bg-blue-500/25"
+              >
+                <span>Custom App Development</span>
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
             </div>
           </motion.div>
 
@@ -435,6 +443,111 @@ export default function SoftwareStudioContent() {
                 onSelectScreenshot={openLightbox}
               />
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Custom App Development */}
+      <section
+        id="custom-app-development"
+        className="relative overflow-hidden border-t border-white/10 bg-[#05070b] px-6 py-20 sm:py-24"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.12),transparent_60%)]"
+        />
+        <div className="relative z-10 mx-auto max-w-6xl">
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-2xl">
+              <p className="text-xs uppercase tracking-[0.32em] text-blue-300/80">
+                Commercial Engineering Service
+              </p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+                Custom App Development
+              </h2>
+              <p className="mt-4 text-base leading-7 text-white/74">
+                We don&apos;t just build apps. We build products. From concept to
+                App Store, our studio engineers native iOS, Android, AI-powered
+                applications, and custom software for ambitious businesses and
+                brands.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3">
+              <Link
+                href="/software/app-development#inquiry"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-blue-600 px-6 py-3 text-sm font-medium uppercase tracking-[0.14em] text-white transition hover:bg-blue-500"
+              >
+                Discuss Your Project
+              </Link>
+              <Link
+                href="/software/app-development"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-white/20 bg-white/5 px-6 py-3 text-sm font-medium uppercase tracking-[0.14em] text-white transition hover:bg-white/10"
+              >
+                <span>View Services & Pricing</span>
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {SERVICE_TIERS.map((tier) => (
+              <Link
+                key={tier.id}
+                href={`/software/app-development#${tier.id}`}
+                className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.025] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] transition hover:border-blue-400/35 hover:bg-white/[0.04]"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-medium uppercase tracking-[0.18em] text-blue-300/85">
+                      {tier.startingPrice}
+                    </span>
+                    <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-white/85" />
+                  </div>
+                  <h3 className="mt-3 text-lg font-semibold text-white">
+                    {tier.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-6 text-white/62">
+                    {tier.summary}
+                  </p>
+                </div>
+
+                <ul className="mt-5 space-y-1.5 border-t border-white/10 pt-4 text-xs text-white/65">
+                  {tier.features.slice(0, 3).map((feature) => (
+                    <li key={feature} className="flex items-center gap-2">
+                      <span
+                        aria-hidden="true"
+                        className="h-1 w-1 shrink-0 rounded-full bg-blue-400"
+                      />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </Link>
+            ))}
+
+            <div className="flex flex-col justify-between rounded-2xl border border-blue-400/25 bg-gradient-to-br from-blue-500/[0.12] via-white/[0.03] to-white/[0.015] p-6">
+              <div>
+                <p className="text-xs font-medium uppercase tracking-[0.18em] text-blue-200">
+                  Starting from €15,000
+                </p>
+                <h3 className="mt-3 text-lg font-semibold text-white">
+                  Independent thinking. Native engineering.
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-white/70">
+                  6–12 week indicative delivery for appropriately scoped
+                  projects, with direct studio communication and full client
+                  ownership of agreed deliverables.
+                </p>
+              </div>
+              <Link
+                href="/software/app-development"
+                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-blue-200 transition hover:text-white"
+              >
+                <span>Explore Custom App Development</span>
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

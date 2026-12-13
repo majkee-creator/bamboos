@@ -303,6 +303,29 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     websiteLabel: "Website",
     supportUrl: "https://glow.bamboos.sk/support",
   },
+  {
+    slug: "legacy",
+    name: "LEGACY — Preserve Your Life",
+    subtitle: "Founder's Edition",
+    category: "Private Vault & Heritage",
+    tagline: "Your life. Your memories. Your legacy.",
+    description:
+      "An ultra-premium private digital vault, personal life archive, family heritage system, and owner-controlled Trusted Access sanctuary for iPhone, iPad, and Mac. One-time purchase with zero subscriptions.",
+    highlights: [
+      "Local-first AES-256-GCM encrypted vault for real estate, watches, fine art, and legal records",
+      "Interactive My Life autobiography, multi-generation Family Heritage, and sealed Time Capsules",
+      "Offline Recovery Kit, portable .legacyarchive backups, and granular Trusted Access packages",
+    ],
+    platforms: ["iOS", "iPadOS", "macOS"],
+    icon: "/software/legacy/icon.png",
+    orientation: "portrait",
+    screenshots: [],
+    appStoreUrl: "",
+    appStoreId: "Pending Release",
+    websiteUrl: "https://legacy.bamboos.sk",
+    websiteLabel: "legacy.bamboos.sk",
+    supportUrl: "https://legacy.bamboos.sk/support",
+  },
 ];
 
 export const IN_DEVELOPMENT_PROJECTS: InDevelopmentProject[] = [
