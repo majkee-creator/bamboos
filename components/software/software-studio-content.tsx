@@ -111,6 +111,11 @@ function AppShowcaseCard({
                     {app.subtitle}
                   </span>
                 )}
+                {app.statusBadge && (
+                  <span className="rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-medium uppercase tracking-[0.16em] text-emerald-200">
+                    {app.statusBadge}
+                  </span>
+                )}
               </div>
 
               <h3 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-[1.75rem]">
@@ -145,7 +150,7 @@ function AppShowcaseCard({
                 className="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg bg-white px-5 py-2.5 text-sm font-medium text-[#05070b] transition hover:bg-white/90"
               >
                 <AppleGlyph />
-                <span>App Store</span>
+                <span>{app.appStoreLabel ?? "App Store"}</span>
                 <ArrowUpRight className="h-4 w-4 opacity-70" />
               </a>
             ) : (

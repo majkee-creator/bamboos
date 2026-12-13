@@ -16,6 +16,8 @@ export type PublishedApp = {
   }[];
   appStoreUrl: string;
   appStoreId: string;
+  appStoreLabel?: string;
+  statusBadge?: string;
   googlePlayUrl?: string;
   googlePlayId?: string;
   googlePlayComingSoon?: boolean;
@@ -320,8 +322,11 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     icon: "/software/legacy/icon.png",
     orientation: "portrait",
     screenshots: [],
-    appStoreUrl: "",
-    appStoreId: "Pending Release",
+    appStoreUrl:
+      "https://apps.apple.com/app/legacy-preserve-your-life/id6846411209",
+    appStoreId: "6846411209",
+    appStoreLabel: "Download on the App Store",
+    statusBadge: "Available Now",
     websiteUrl: "https://legacy.bamboos.sk",
     websiteLabel: "legacy.bamboos.sk",
     supportUrl: "https://legacy.bamboos.sk/support",
