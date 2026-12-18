@@ -182,10 +182,10 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     category: "Photography",
     tagline: "See Beyond Reality — One camera. Infinite realities.",
     description:
-      "Transform your camera into a window across reality. Capture native photos and 4K video for free, understand your surroundings with on-device and cloud visual intelligence, reimagine spaces in true perspective, explore Time Travel reconstructions, talk naturally with AURA Voice, and keep private visual memories in My World.",
+      "Transform your camera into a window across reality. Meet AURA Live, a real-time AI video companion that sees your world through your camera, alongside native 4K capture, on-device and cloud visual intelligence, spatial Reimagine, Time Travel reconstructions, and private Living Memories in My World.",
     highlights: [
+      "AURA Live — Face-to-face real-time AI video companion (English) with live camera sharing",
       "Native Camera & 4K Video + Reality Slider (Understand, Reimagine, Time Travel)",
-      "Natural camera-grounded AURA Voice and 9:16 transformation video export",
       "Private local-first My World memory protected by Face ID & Android Biometrics",
     ],
     platforms: ["iOS", "iPadOS", "Android"],
