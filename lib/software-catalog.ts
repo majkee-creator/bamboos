@@ -34,9 +34,55 @@ export type InDevelopmentProject = {
 
 export const PUBLISHED_APPS: PublishedApp[] = [
   {
+    slug: "auraworld",
+    name: "AURA: AI Reality Camera",
+    featured: true,
+    statusBadge: "AURA 3.0",
+    category: "Photography",
+    tagline: "AI has a face now. Meet AURA.",
+    description:
+      "A new way to experience artificial intelligence through your camera. Understand the world in real time, reimagine interiors and architecture, travel through time (1520 & 2150), and preserve Living Memories in a private Face ID-protected diary — with face-to-face AURA Live video conversations coming soon.",
+    highlights: [
+      "Understand, Reimagine (Before & After), Time Travel & My World Living Memories — Available Now",
+      "AURA Live — Face-to-face real-time AI video companion (Coming Soon, awaiting Nuance API activation)",
+      "Native 4K Camera & private on-device 9:16 video export on iOS, iPadOS & Android",
+    ],
+    platforms: ["iOS", "iPadOS", "Android"],
+    icon: "/software/auraworld/icon.jpg",
+    orientation: "portrait",
+    screenshots: [
+      {
+        src: "/software/auraworld/screen-1.jpg",
+        alt: "AURA Live face-to-face AI video companion preview on iPhone",
+      },
+      {
+        src: "/software/auraworld/screen-understand.jpg",
+        alt: "AURA Understand identifying Amalfi coastal architecture",
+      },
+      {
+        src: "/software/auraworld/screen-2.jpg",
+        alt: "AURA Reimagine Before and After Japanese Sanctuary interior",
+      },
+      {
+        src: "/software/auraworld/screen-3.jpg",
+        alt: "AURA Time Travel 1520 historical AI reconstruction",
+      },
+      {
+        src: "/software/auraworld/screen-memories.jpg",
+        alt: "AURA My World Living Memories Face ID protected visual diary",
+      },
+    ],
+    appStoreUrl: "https://apps.apple.com/app/auraworld-ai-companion/id6785294588",
+    appStoreId: "6785294588",
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.bamboos.aura",
+    googlePlayId: "com.bamboos.aura",
+    websiteUrl: "https://auraworld.app",
+    websiteLabel: "auraworld.app",
+    supportUrl: "https://auraworld.app/support.html",
+  },
+  {
     slug: "now",
     name: "NOW – Meet Your Friends",
-    featured: true,
     category: "Social Networking",
     tagline: "Less planning. More living. The best time is NOW.",
     description:
@@ -175,42 +221,6 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     appStoreUrl: "https://apps.apple.com/app/wildswitch/id6832195230",
     appStoreId: "6832195230",
     supportUrl: "https://www.bamboos.sk/wildswitch/support",
-  },
-  {
-    slug: "auraworld",
-    name: "AURA: AI Reality Camera",
-    category: "Photography",
-    tagline: "See Beyond Reality — One camera. Infinite realities.",
-    description:
-      "Transform your camera into a window across reality. Meet AURA Live, a real-time AI video companion that sees your world through your camera, alongside native 4K capture, on-device and cloud visual intelligence, spatial Reimagine, Time Travel reconstructions, and private Living Memories in My World.",
-    highlights: [
-      "AURA Live — Face-to-face real-time AI video companion (English) with live camera sharing",
-      "Native Camera & 4K Video + Reality Slider (Understand, Reimagine, Time Travel)",
-      "Private local-first My World memory protected by Face ID & Android Biometrics",
-    ],
-    platforms: ["iOS", "iPadOS", "Android"],
-    icon: "/software/auraworld/icon.jpg",
-    orientation: "portrait",
-    screenshots: [
-      {
-        src: "/software/auraworld/screen-1.jpg",
-        alt: "AURA: AI Reality Camera hero interface and Reality Slider",
-      },
-      {
-        src: "/software/auraworld/screen-2.jpg",
-        alt: "AURA Reimagine Before and After spatial interior transformation",
-      },
-      {
-        src: "/software/auraworld/screen-3.jpg",
-        alt: "AURA Time Travel historical AI reconstruction",
-      },
-    ],
-    appStoreUrl: "https://apps.apple.com/app/auraworld-ai-companion/id6785294588",
-    appStoreId: "6785294588",
-    googlePlayComingSoon: true,
-    websiteUrl: "https://auraworld.app",
-    websiteLabel: "Website",
-    supportUrl: "https://auraworld.app/support.html",
   },
   {
     slug: "meetbrief",

@@ -418,6 +418,139 @@ export default function SoftwareStudioContent() {
         </div>
       </section>
 
+      {/* Featured AURA Cinematic Spotlight */}
+      <section
+        aria-labelledby="aura-spotlight-title"
+        className="relative overflow-hidden border-t border-white/10 bg-[#04060a] px-6 py-20 sm:py-28"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 right-0 h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(34,211,238,0.16),rgba(99,102,241,0.10)_45%,transparent_72%)] blur-3xl"
+        />
+        <div className="relative z-10 mx-auto max-w-6xl">
+          <div className="grid items-center gap-12 lg:grid-cols-12">
+            <div className="lg:col-span-6">
+              <div className="mb-5 flex flex-wrap items-center gap-2.5">
+                <span className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-cyan-200">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  <span>Featured Flagship · AURA 3.0</span>
+                </span>
+                <span className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] text-white/75">
+                  AURA Live · Coming Soon
+                </span>
+              </div>
+
+              <h2
+                id="aura-spotlight-title"
+                className="text-4xl font-bold leading-[1.03] tracking-tight text-white sm:text-5xl md:text-6xl"
+              >
+                AI has a face now.
+              </h2>
+
+              <p className="mt-4 text-lg leading-7 text-white/80 sm:text-xl">
+                Meet AURA. A new way to experience artificial intelligence.
+              </p>
+
+              <p className="mt-4 max-w-xl text-sm leading-7 text-white/65 sm:text-base">
+                Understand the world through your camera, reimagine spaces in
+                real time, travel through time to 1520 or 2150, and preserve
+                Living Memories privately — with face-to-face AURA Live video
+                conversations rolling out soon.
+              </p>
+
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="https://apps.apple.com/app/auraworld-ai-companion/id6785294588"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[46px] items-center gap-2.5 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-[#05070b] transition hover:bg-white/90"
+                >
+                  <AppleGlyph />
+                  <span>App Store</span>
+                  <ArrowUpRight className="h-4 w-4 opacity-70" />
+                </a>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.bamboos.aura"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[46px] items-center gap-2.5 rounded-xl border border-white/18 bg-white/[0.06] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/[0.12]"
+                >
+                  <GooglePlayGlyph />
+                  <span>Google Play</span>
+                  <ArrowUpRight className="h-4 w-4 opacity-70" />
+                </a>
+                <a
+                  href="https://auraworld.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[46px] items-center gap-2 rounded-xl border border-cyan-400/35 bg-cyan-500/10 px-5 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-500/20"
+                >
+                  <Globe className="h-4 w-4" />
+                  <span>auraworld.app</span>
+                  <ArrowUpRight className="h-4 w-4 opacity-70" />
+                </a>
+              </div>
+            </div>
+
+            {/* Photorealistic iPad Pro & iPhone 17 Pro Max Mockups */}
+            <div className="relative flex min-h-[420px] items-end justify-center lg:col-span-6 sm:min-h-[470px]">
+              <div className="w-[74%] max-w-[360px] -translate-x-8 -translate-y-3 rounded-[24px] bg-gradient-to-br from-slate-500 via-slate-800 to-slate-950 p-2.5 shadow-[0_32px_90px_rgba(0,0,0,0.85)] ring-1 ring-white/20">
+                <div className="relative aspect-[1512/2052] overflow-hidden rounded-[16px] bg-black">
+                  <Image
+                    src="/software/auraworld/ipad-02.jpg"
+                    alt="AURA running on iPad Pro"
+                    fill
+                    sizes="(max-width: 1024px) 60vw, 360px"
+                    className="object-cover"
+                    priority
+                  />
+                </div>
+              </div>
+
+              <div className="absolute right-2 bottom-0 z-10 w-[48%] max-w-[230px] rounded-[38px] bg-gradient-to-br from-slate-400 via-slate-800 to-slate-950 p-2 shadow-[0_36px_96px_rgba(0,0,0,0.92)] ring-1 ring-white/25">
+                <div className="relative aspect-[982/2182] overflow-hidden rounded-[30px] bg-black">
+                  <div
+                    aria-hidden="true"
+                    className="absolute top-2.5 left-1/2 z-10 h-4 w-14 -translate-x-1/2 rounded-full bg-black ring-1 ring-white/10"
+                  />
+                  <Image
+                    src="/software/auraworld/screen-1.jpg"
+                    alt="AURA Live interface preview on iPhone 17 Pro Max"
+                    fill
+                    sizes="(max-width: 1024px) 42vw, 230px"
+                    className="object-cover"
+                    priority
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Cinematic Product Film */}
+          <div className="mt-14 overflow-hidden rounded-3xl border border-white/10 bg-[#080b12] shadow-[0_32px_90px_rgba(0,0,0,0.75)]">
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              poster="/software/auraworld/aura-showcase-poster.jpg"
+              aria-label="AURA 3.0 product showcase film"
+              className="aspect-[1600/686] w-full object-cover"
+            >
+              <source
+                src="/software/auraworld/aura-showcase.mp4"
+                type="video/mp4"
+              />
+            </video>
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 bg-[#06090f]/90 px-6 py-3.5 text-xs uppercase tracking-[0.2em] text-white/55">
+              <span>AURA 3.0 · One camera. Infinite realities.</span>
+              <span>Understand · Reimagine · Time Travel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Published Applications */}
       <section
         id="published"
